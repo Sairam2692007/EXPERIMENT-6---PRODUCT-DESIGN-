@@ -4,37 +4,38 @@ AIM : TO DEISGN THE GIVEN ELECTRICAL PRODUCT IN 3D ENVIRONMENT
 
 CIRCUIT DIAGRAM:
 
-<img width="917" height="552" alt="image" src="https://github.com/user-attachments/assets/d18dd023-5888-47b9-8e20-004ec0fec9b9" /> <br>
+<img width="792" height="546" alt="image" src="https://github.com/user-attachments/assets/58e291a0-f2af-4ab4-8d39-55a50afae423" /> <br>
 
-PROCEDURE:
+Procedure:
 
-Open CATIA 3DEXPERIENCE and select the Electrical 3D Design or suitable Assembly Design application.
+Open CATIA 3DEXPERIENCE and select the Electrical 3D Part Design application.
 
-Create a new assembly to design the electrical wiring harness.
+Create a new electrical harness assembly.
 
-Insert the required connector components into the assembly.
+Insert the required connector components into the assembly using the Device command.
 
-Place two Connector 1 components, two Connector 2 components, one Connector 3 component and one Connector 4 component according to the given diagram.
+Insert the support components and position them along the required wiring path.
 
-Insert two Support components at the specified positions along the main wiring route.
+Select the Branch tab and create the main wiring route between the connector locations.
 
-Create the main horizontal wiring route connecting the harness components.
+Use the Electrical Branch Geometry command to define the main harness path.
 
-Create a branch from the main route and connect it to the first Connector 1.
+Create the required branching routes to connect the remaining connectors.
 
-Create an upward branch from the main route and connect it to Connector 3.
+Use the required routing points to define the direction and shape of each branch.
 
-Create another branch from the Connector 3 route and connect it to Connector 2.
+Apply suitable bend curves to obtain smooth transitions between the branches.
 
-Connect Connector 4 at the right end of the main horizontal route.
+Position the support components along the wiring harness to hold and guide the wires.
 
-Create the lower branching route and connect the remaining Connector 1 and Connector 2 components.
+Connect the branch ends to the respective connector locations.
 
-Position both Support components along the main route as shown in the diagram.
+Check the alignment, routing path and positioning of all connectors and supports.
 
-Check the connections, branch positions and alignment of all connectors.
+Verify the completed 3D wiring harness and save the design.
 
-Save the completed electrical wiring harness assembly.
+Ensure that the assembly is saved successfully.
+
 
 OUTPUT:
 
