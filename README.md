@@ -38,7 +38,7 @@ Save the completed electrical wiring harness assembly.
 
 OUTPUT:
 
-<img width="1587" height="832" alt="image" src="https://github.com/user-attachments/assets/0fa9c32d-1c69-4272-9c2c-3e492b721228" /> <br>
+<img width="1600" height="831" alt="image" src="https://github.com/user-attachments/assets/b2429d67-f8d2-4349-a393-227dc882ca33" />
 
 RESULT:
 
